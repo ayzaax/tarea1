@@ -1,0 +1,120 @@
+.parrafocomun {
+    color : white;
+    background-color: gray;
+    
+}
+
+#parrafounico {
+    color : black;
+    background-color: green;
+}
+
+ #intro .first em {
+    color : red;
+    font-size: 130%
+
+}
+    
+
+p.serif {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+p.sansserif {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p.monospace {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.main {
+    height: 150px;
+    width: 400px;
+    background-color: lightskyblue;
+    display: flex;
+    justify-content: center; /* horizontal*/
+    align-items: center; /* vertical*/
+}
+
+#titulo {
+    color: blue;
+    font-size: 30pt;
+    text-shadow: 5px 2px 4px gray; /* x en y luego blur*/
+    }
+
+.caja {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 20px;
+    background-color: lightcoral;
+}  
+
+p.dotted {
+    border-style: dotted;
+}
+
+p.dashed{
+    border-style: dashed;
+}
+
+p.outset{
+    border-style: outset;
+}
+
+p.double{
+    border-style: double;
+}
+
+p.border{
+    padding: 10px;
+    border: 5px solid green;
+}
+
+ol.lower-alpha {
+    list-style-type: lower-alpha;
+}
+
+ul.cuadrados{
+    list-style-type: square;
+}
+
+
+ul.circulos{
+    list-style-type: circle;
+}
+
+tr.encabezado {
+    font-weight: bold;
+    background-color: yellow;
+            }
+
+label {
+    position:fixed;
+    top: 30px;
+    right: 5px;
+    color: purple;
+}
+
+#textolargo {
+    height: 50px;
+    width: 150px;
+    background-color: lightblue;
+    overflow: scroll;
+}
+
+.contenedor-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    width: 30%;
+    background-color: lightpink;
+    padding: 20px;
+}
+
+body {
+    background-color: bisque;
+}

@@ -1,0 +1,413 @@
+ /* ==============================
+   VARIABLES DE COLOR
+============================== */
+:root {
+  --rosa-claro:   #fce4ec;   
+  --rosa-medio:   #f8b4c8;   
+  --rosa-fuerte:  #e8728a;   
+  --rosa-pastel:  #ffd6e0;   
+  --rosa-oscuro:  #c2546a;   
+  --crema:        #fff8f9;   
+  --gris-rosa:    #9e7a82;   
+  --marron-suave: #7a5560;   
+}
+
+/* ==============================
+   RESET
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--rosa-claro);
+  background-image: radial-gradient(circle, var(--rosa-medio) 1px, transparent 1px);
+  background-size: 28px 28px;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  color: var(--marron-suave);
+  cursor: default;
+  min-width: 900px;  
+}
+
+/* ==============================
+   LAYOUT PRINCIPAL
+============================== */
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+/* ==============================
+   ID: #sidebar — barra lateral fija
+============================== */
+#sidebar {
+  background-color: var(--crema);
+  border-right: 1px solid var(--rosa-medio);
+  padding: 60px 36px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: var(--rosa-medio);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  border: 6px solid var(--rosa-pastel);
+}
+
+#sidebar h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;       
+  font-weight: 300;
+  font-style: italic;
+  color: var(--rosa-oscuro); 
+  line-height: 1.2;
+}
+
+#sidebar .tagline {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gris-rosa);
+}
+
+.divisor {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--rosa-medio);
+  font-size: 12px;
+}
+
+.divisor::before,
+.divisor::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--rosa-medio);
+}
+
+.nav-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.nav-sidebar a {
+  text-decoration: none;
+  font-size: 12px;
+  color: var(--gris-rosa);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.nav-sidebar a:hover {
+  background: var(--rosa-pastel);
+  color: var(--rosa-oscuro);
+}
+
+.flores-deco {
+  font-size: 22px;
+  letter-spacing: 6px;
+  opacity: 0.5;
+}
+
+/* ==============================
+   CONTENIDO PRINCIPAL
+============================== */
+.contenido {
+  padding: 70px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+}
+
+/* ==============================
+   ENCABEZADO DE SECCIÓN
+============================== */
+.titulo-seccion {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 52px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--rosa-fuerte); 
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.subtitulo-seccion {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gris-rosa);
+  margin-bottom: 36px;
+}
+
+/* ==============================
+   SECCIÓN HERO
+============================== */
+#hero {
+  background-color: var(--crema);
+  border-radius: 32px;
+  padding: 70px 60px;
+  border: 1px solid var(--rosa-medio);
+}
+
+#hero .bienvenida {
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--rosa-fuerte);
+  margin-bottom: 16px;
+}
+
+#hero h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 88px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--marron-suave);
+  line-height: 0.9;
+  margin-bottom: 28px;
+}
+
+#hero h2 span {
+  color: var(--rosa-fuerte);
+}
+
+#hero p {
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 480px;
+  color: var(--gris-rosa);
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 6px 18px;
+  border-radius: 20px;
+  background-color: var(--rosa-pastel);
+  border: 1px solid var(--rosa-medio);
+  font-size: 11px;
+  color: var(--rosa-oscuro);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.tag:hover {
+  background-color: var(--rosa-medio);
+}
+
+/* ==============================
+   SECCIÓN: SOBRE MÍ
+============================== */
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 18px;
+}
+
+.tarjeta {
+  background-color: var(--crema);
+  border: 1px solid var(--rosa-medio);
+  border-radius: 20px;
+  padding: 30px 26px;
+}
+
+.tarjeta:hover {
+  background-color: var(--rosa-pastel);
+}
+
+.tarjeta .deco {
+  font-size: 30px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.tarjeta h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  color: var(--rosa-fuerte);
+  margin-bottom: 8px;
+}
+
+.tarjeta p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--gris-rosa);
+}
+
+/* ==============================
+   SECCIÓN: HABILIDADES
+============================== */
+.habilidades-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.habilidad-item {
+  display: grid;
+  grid-template-columns: 180px 1fr 40px;
+  align-items: center;
+  gap: 20px;
+}
+
+.habilidad-item span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rosa-oscuro);
+}
+
+.barra {
+  height: 6px;
+  background-color: var(--rosa-pastel);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.barra-inner {
+  height: 100%;
+  background-color: var(--rosa-fuerte);
+  border-radius: 6px;
+}
+
+.habilidad-item .pct {
+  font-size: 11px;
+  color: var(--gris-rosa);
+  text-align: right;
+}
+
+/* ==============================
+   SECCIÓN: HOBBIES
+============================== */
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.hobby {
+  text-align: center;
+  padding: 36px 20px;
+  border-radius: 20px;
+  background-color: var(--crema);
+  border: 1px solid var(--rosa-medio);
+}
+
+.hobby:hover {
+  background-color: var(--rosa-pastel);
+}
+
+.hobby .emoji {
+  font-size: 42px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.hobby h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  font-style: italic;
+  color: var(--rosa-fuerte);
+  margin-bottom: 6px;
+}
+
+.hobby p {
+  font-size: 12px;
+  color: var(--gris-rosa);
+  line-height: 1.7;
+}
+
+/* ==============================
+   ID: #contacto
+============================== */
+#contacto {
+  background-color: var(--rosa-fuerte);
+  border-radius: 32px;
+  padding: 70px 60px;
+  text-align: center;
+}
+
+#contacto h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-style: italic;
+  font-weight: 300;
+  color: white;
+  margin-bottom: 12px;
+}
+
+#contacto p {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: white;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.redes {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.boton-red {
+  padding: 13px 30px;
+  border-radius: 30px;
+  background-color: white;
+  border: 1px solid white;
+  color: var(--rosa-fuerte);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.boton-red:hover {
+  background-color: var(--crema);
+  color: var(--rosa-oscuro);
+}
+
+/* ==============================
+   FOOTER
+============================== */
+footer {
+  text-align: center;
+  padding: 28px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gris-rosa);
+  border-top: 1px solid var(--rosa-medio);
+}
+
+footer span {
+  color: var(--rosa-fuerte);
+}
